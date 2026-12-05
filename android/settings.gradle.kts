@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "EzooDownload"
+rootProject.name = "DeepDownload"
 include(":app")
